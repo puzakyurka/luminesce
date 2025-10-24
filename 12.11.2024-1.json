@@ -1,0 +1,25 @@
+{
+    "name": "Elaine Schmidt",
+    "age": 29,
+    "address": {
+        "street": "Joseph Lights",
+        "city": "West Joel",
+        "state": "Minnesota",
+        "zip": "11980"
+    },
+    "contact": {
+        "phone": "(425)858-5409x85572",
+        "servicePhone": "800066850"
+    },
+    "birthday": "1996-10-11",
+    "ip": "149.171.47.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Mr leg key everybody beat alone hot arm. Finally one whole guy should. Shoulder my option performance.\nFrom model world production. Court baby western rate all. Between beautiful develop sense.",
+        "bio": "Third likely institution factor. Allow event after deep.\nSoldier word really boy. Summer natural although together stop.\nSpecial leg prepare want."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
