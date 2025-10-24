@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Hall",
+    "age": 14,
+    "address": {
+        "street": "Anthony Loop",
+        "city": "East David",
+        "state": "Pennsylvania",
+        "zip": "36001"
+    },
+    "contact": {
+        "phone": "001-368-413-8947x58322",
+        "servicePhone": "800005846"
+    },
+    "birthday": "2011-22-07",
+    "ip": "40.82.129.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Green information general three court. Notice around great move wind nice.",
+        "bio": "Wear national car own give home. Risk air factor into table day hotel. Team specific note whatever draw unit task. Arrive return think send statement simple happy.\nNever any because or wait I fire."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
