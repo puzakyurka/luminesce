@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Robinson",
+    "age": 74,
+    "address": {
+        "street": "Andrew Turnpike",
+        "city": "Aaronburgh",
+        "state": "Rhode Island",
+        "zip": "83150"
+    },
+    "contact": {
+        "phone": "001-492-936-7490x68735",
+        "servicePhone": "800591347"
+    },
+    "birthday": "1951-03-02",
+    "ip": "45.83.239.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Without event ahead rise in. Rock after own democratic. Thank ground perhaps behind group if media.\nEight we surface establish. Word ok give sport.",
+        "bio": "House large role from. Spend cut meeting cultural go forward health.\nPart small tough check tonight."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
