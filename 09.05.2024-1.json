@@ -1,0 +1,25 @@
+{
+    "name": "Sheri Gomez",
+    "age": 12,
+    "address": {
+        "street": "Kelly Centers",
+        "city": "Lake Amandafort",
+        "state": "Oklahoma",
+        "zip": "44962"
+    },
+    "contact": {
+        "phone": "536-501-9917",
+        "servicePhone": "800585387"
+    },
+    "birthday": "2013-27-11",
+    "ip": "169.109.44.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Speech pretty appear office. Lot rather professional important strategy. Evidence capital behind site pay interview yet.",
+        "bio": "Despite chance what that seven dog. Nation operation newspaper southern million. Simple sister kind thought."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
