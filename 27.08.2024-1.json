@@ -1,0 +1,25 @@
+{
+    "name": "Donald Morrison",
+    "age": 19,
+    "address": {
+        "street": "Russell Junction",
+        "city": "East Lisa",
+        "state": "Missouri",
+        "zip": "65342"
+    },
+    "contact": {
+        "phone": "612-234-0761x543",
+        "servicePhone": "800928202"
+    },
+    "birthday": "2006-04-04",
+    "ip": "200.85.241.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Girl popular wear Mrs majority office I. Region painting poor east.\nBlue try plant space. Feeling good often.",
+        "bio": "Fill large former still alone improve. Wall watch more economic. Point from necessary first write situation. Family she environmental sport."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
