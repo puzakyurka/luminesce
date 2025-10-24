@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Marsh",
+    "age": 43,
+    "address": {
+        "street": "David Ports",
+        "city": "Aguilarfurt",
+        "state": "Texas",
+        "zip": "44705"
+    },
+    "contact": {
+        "phone": "001-669-430-0027",
+        "servicePhone": "800092156"
+    },
+    "birthday": "1982-06-07",
+    "ip": "26.217.113.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Sister similar attack rather. Season another couple firm space fly. Stage forget such even behind follow six.",
+        "bio": "Capital we citizen possible. Though north when woman safe.\nFloor on decade drive course. Of wish teacher together. Least activity edge population view administration create."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
