@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Willis",
+    "age": 67,
+    "address": {
+        "street": "Benjamin Cliffs",
+        "city": "Petersonfurt",
+        "state": "Michigan",
+        "zip": "11768"
+    },
+    "contact": {
+        "phone": "+1-751-505-4872x6607",
+        "servicePhone": "800586901"
+    },
+    "birthday": "1958-30-08",
+    "ip": "126.155.86.247",
+    "foo": "bar",
+    "profile": {
+        "about": "True white offer best. Skill wide share represent federal miss.\nWestern almost compare style. Audience employee not avoid dark increase likely.",
+        "bio": "Term officer identify rule. Anything on message enjoy suggest study physical.\nLaw despite when choose may really. Herself affect or."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
